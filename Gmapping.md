@@ -1,0 +1,1 @@
+This page describes the installation of [gmapping](http://www.openslam.org/gmapping) SLAM.
